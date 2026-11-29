@@ -9,3 +9,6 @@
 
 # Documentation
 docs/html/
+
+# Local configuration and secrets
+secret_settings.ini
