@@ -30,7 +30,7 @@ Shared battery types, constants, and the `IBatteryDriver` interface are provided
 
 ## Current Status
 
-EmbeddedNodeLibs is actively used in ESP32-based projects, including RoomClimateNode. The library components are functional and continue to evolve. Native unit tests are available for BatterySensor. Further improvements, including the removal of application-specific dependencies and the extension of native test coverage, are tracked in [GitHub Issues](https://github.com/KennethK88/EmbeddedNodeLibs/issues).
+EmbeddedNodeLibs is actively used in ESP32-based projects, including RoomClimateNode. The library components are functional and continue to evolve. Native unit tests are available for BatterySensor. Embedded tests are available for ESP32BatteryDriver, WiFiConnectionManager, and MqttClientService. Further improvements, including the removal of application-specific dependencies and the extension of test coverage, are tracked in [GitHub Issues](https://github.com/KennethK88/EmbeddedNodeLibs/issues).
 
 
 ## Technologies
