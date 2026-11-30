@@ -1,17 +1,21 @@
-#include "HardwareConfig.h"
-
 #include <BatteryTypes.h>
 #include <BatteryConstants.h>
 #include <ESP32BatteryDriver.h>
 
 #include <unity.h>
 
+namespace
+{
+    constexpr AdcPin BATTERY_ADC_PIN = 35;
+    constexpr float BATTERY_VOLTAGE_DIVIDER_FACTOR = 2.0f;
+}
+
 void test_esp32_battery_driver_should_measure_battery_voltage_in_valid_range()
 {
     // NOTE: This test requires a connected battery and a working analog voltage measurement circuit.
 
     // Arrange
-    ESP32BatteryDriver esp32BatteryDriver{HardwareConfig::BATTERY_ADC_PIN, HardwareConfig::BATTERY_VOLTAGE_DIVIDER_FACTOR};
+    ESP32BatteryDriver esp32BatteryDriver{BATTERY_ADC_PIN, BATTERY_VOLTAGE_DIVIDER_FACTOR};
     esp32BatteryDriver.init();
 
     // Act
