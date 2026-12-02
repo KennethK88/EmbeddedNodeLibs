@@ -46,5 +46,5 @@ class FirmwareUpdateService
          * @return True when the maintenance window completes normally.
          *         Does not indicate firmware update success.
          */        
-        bool runMaintenanceWindow();
+        void runMaintenanceWindow();
 };

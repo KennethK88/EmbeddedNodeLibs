@@ -26,7 +26,7 @@ void FirmwareUpdateService::handle()
     ArduinoOTA.handle();
 }
 
-bool FirmwareUpdateService::runMaintenanceWindow()
+void FirmwareUpdateService::runMaintenanceWindow()
 {
     const Milliseconds startTime = millis();
     while ((millis() - startTime) < OTA_MAINTENANCE_WINDOW_MS)
@@ -34,5 +34,4 @@ bool FirmwareUpdateService::runMaintenanceWindow()
         handle();
         vTaskDelay(pdMS_TO_TICKS(OTA_HANDLE_INTERVAL_MS));
     }
-    return true;
 }
