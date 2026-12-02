@@ -55,7 +55,7 @@ package "EmbeddedNodeLibs" {
         class FirmwareUpdateService {
             +init() : bool
             +handle() : void
-            +runMaintenanceWindow() : bool
+            +runMaintenanceWindow() : void
         }
 
         class MqttOtaRequestReader {
