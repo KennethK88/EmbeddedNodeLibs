@@ -43,8 +43,6 @@ class FirmwareUpdateService
          * A successful firmware update may trigger a device restart
          * before the method returns.
          *
-         * @return True when the maintenance window completes normally.
-         *         Does not indicate firmware update success.
          */        
-        bool runMaintenanceWindow();
+        void runMaintenanceWindow();
 };
