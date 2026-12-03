@@ -10,9 +10,8 @@
 /**
  * @brief Provides constants for battery voltage measurements and battery levels.
  *
- * Includes voltage limits for linear battery level calculation,
- * valid battery level boundaries, and special values representing
- * measurement errors or uninitialized states.
+ * Includes valid battery level boundaries and special values
+ * representing measurement errors or uninitialized states.
  */
 namespace BatteryConstants
 {
