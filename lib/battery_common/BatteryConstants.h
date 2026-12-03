@@ -16,12 +16,6 @@
  */
 namespace BatteryConstants
 {
-    /// Battery voltage representing an empty battery in the linear level calculation.
-    constexpr BatteryVoltage BATTERY_VOLTAGE_EMPTY = 3.0f;
-
-    /// Battery voltage representing a fully charged battery in the linear level calculation.
-    constexpr BatteryVoltage BATTERY_VOLTAGE_FULL = 4.2f;
-
     /// Special voltage value indicating a battery voltage measurement error.
     constexpr BatteryVoltage BATTERY_VOLTAGE_MEASUREMENT_ERROR = -999.0f;
 
