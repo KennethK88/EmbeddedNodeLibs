@@ -1,6 +1,9 @@
 #pragma once
 
 #include <IBatteryDriver.h>
+#include <BatteryTypes.h>
+
+#include <cstddef>
 
 /**
  * @file BatterySensor.h
@@ -19,6 +22,8 @@ class BatterySensor
 {
     private:
         IBatteryDriver& batteryDriver;
+        const std::size_t arraySize;
+        const BatteryDischargePoint* const ptrBatteryDischargePoint;
 
     public:
 
@@ -28,7 +33,7 @@ class BatterySensor
          * @param batteryDriver Reference to the battery driver.
          *                      The driver must outlive the BatterySensor instance.
          */
-        BatterySensor(IBatteryDriver& batteryDriver) : batteryDriver(batteryDriver) {}
+        BatterySensor(IBatteryDriver& batteryDriver, std::size_t arraySize, const BatteryDischargePoint* batteryDischargePoint) : batteryDriver(batteryDriver), arraySize(arraySize), ptrBatteryDischargePoint(batteryDischargePoint) {}
 
         /**
          * @brief Calculates the battery level from the last measured battery voltage.
