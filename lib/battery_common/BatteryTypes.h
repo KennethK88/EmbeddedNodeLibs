@@ -24,3 +24,15 @@ using BatteryLevel = std::uint8_t;
  * @brief Represents a GPIO pin used for analog-to-digital conversion.
  */
 using AdcPin = std::uint8_t;
+
+/**
+ * @brief Represents a support point of a battery discharge curve.
+ *
+ * Associates a battery voltage with its corresponding battery level
+ * for lookup table-based battery level calculation.
+ */
+struct BatteryDischargePoint
+{
+    BatteryVoltage batteryVoltage;
+    BatteryLevel batteryLevel;
+};

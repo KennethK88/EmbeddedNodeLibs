@@ -16,7 +16,7 @@ The project focuses on modular software architecture, separation of responsibili
 
 | Category | Library | Purpose |
 |---|---|---|
-| Battery | `BatterySensor` | Battery level estimation |
+| Battery | `BatterySensor` | Battery level estimation using configurable discharge curves and piecewise linear interpolation |
 | Battery | `ESP32BatteryDriver` | ESP32 battery voltage measurement |
 | Connectivity | `WiFiConnectionManager` | Wi-Fi connection management |
 | Connectivity | `MqttClientService` | MQTT communication |
@@ -25,7 +25,7 @@ The project focuses on modular software architecture, separation of responsibili
 | Firmware & OTA | `MqttOtaStatusPublisher` | OTA maintenance window status publishing |
 | Firmware & OTA | `MqttFirmwareVersionPublisher` | Firmware version publishing |
 
-Shared battery types, constants, and the `IBatteryDriver` interface are provided through `battery_common`.
+Shared battery types, constants, battery discharge curves, and the `IBatteryDriver` interface are provided through `battery_common`.
 
 
 ## Current Status
