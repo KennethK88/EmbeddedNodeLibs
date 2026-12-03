@@ -24,3 +24,9 @@ using BatteryLevel = std::uint8_t;
  * @brief Represents a GPIO pin used for analog-to-digital conversion.
  */
 using AdcPin = std::uint8_t;
+
+struct BatteryDischargePoint
+{
+    BatteryVoltage batteryVoltage;
+    BatteryLevel batteryLevel;
+};
