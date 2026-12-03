@@ -29,6 +29,15 @@ package "EmbeddedNodeLibs" {
         class BatterySensor {
             +getBatteryLevel() const : BatteryLevel
         }
+
+        class BatteryDischargePoint <<struct>> {
+            +batteryVoltage : BatteryVoltage
+            +batteryLevel : BatteryLevel
+        }
+
+        class BatteryDischargeCurves <<namespace>> {
+            +LIPO_1S : std::array<BatteryDischargePoint, 11>
+        }
     }
 
     package "Connectivity" {
@@ -86,6 +95,8 @@ IBatteryDriver <|.. ESP32BatteryDriver
 ' ============================================================
 
 BatterySensor --> IBatteryDriver
+BatterySensor --> BatteryDischargePoint
+BatteryDischargeCurves ..> BatteryDischargePoint
 
 ' ============================================================
 ' MQTT dependencies
